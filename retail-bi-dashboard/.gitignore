@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv
+venv/
+*.pbix
+data/raw/
+data/processed/
+docs/*.png
+.DS_Store
+Thumbs.db
